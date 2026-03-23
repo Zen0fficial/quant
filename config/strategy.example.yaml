@@ -1,0 +1,13 @@
+name: sma-crossover-demo
+symbol: US.AAPL
+ktype: K_5M
+autype: QFQ
+session: N/A
+history_bars: 250
+short_window: 10
+long_window: 30
+quantity: 100
+poll_interval_seconds: 60
+place_orders: false
+trade_env: SIMULATE
+

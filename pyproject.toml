@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "futu-quant-starter"
+version = "0.1.0"
+description = "Starter quant trading project built around Futu OpenAPI and OpenD."
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "futu-api==10.1.6108",
+  "pandas>=2.2,<4.0",
+  "python-dotenv>=1.0,<2.0",
+  "PyYAML>=6.0,<7.0",
+  "typer>=0.12,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0,<10.0",
+]
+
+[project.scripts]
+futu-quant = "futu_quant.cli:app"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+filterwarnings = [
+  "ignore:Call to deprecated create function:DeprecationWarning",
+]
